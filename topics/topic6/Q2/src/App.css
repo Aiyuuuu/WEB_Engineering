@@ -1,0 +1,36 @@
+.mainContainer{
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 800px;
+  height: 300px;
+  border: 2px solid black;
+  border-radius: 6px;
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+h2{
+  margin: 10px;
+  width: 100%;
+  height: fit-content;
+}
+
+.comp1{
+  width: 230px;
+  height: 200px;
+  border: 2px solid black;
+  border-radius: 6px;
+
+}
+
+
+.comp2{
+  width: 230px;
+  height: 200px;
+  border: 2px solid black;
+  border-radius: 6px;
+}
+

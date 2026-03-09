@@ -1,0 +1,36 @@
+
+.mainDiv {
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 5px 8px rgba(126, 126, 126, 0.485);
+    background-color: rgba(175, 175, 175, 0.865);
+}
+
+img {
+    border: 2px solid rgba(0, 0, 0, 0);
+    width: 99%;
+    height: 65%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1rem;
+    margin: 6px 6px;
+}
+
+.price{
+    font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.5rem;
+      padding: 0;
+      margin: 6px 6px 20px 6px;
+      
+}
+

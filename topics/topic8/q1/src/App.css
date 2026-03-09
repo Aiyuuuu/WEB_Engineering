@@ -1,0 +1,47 @@
+.container {
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+.heading {
+  margin-bottom: 30px;
+  color: #333333;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 2px 2px 5px lightgray;
+  width: 250px;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid lightgray;
+}
+
+.name {
+  font-size: 20px;
+  color: black;
+  margin-bottom: 5px;
+}
+
+.role {
+  color: gray;
+  font-size: 16px;
+  margin-top: 0;
+}

@@ -1,0 +1,79 @@
+.contactWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f7fafc;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navBar {
+  background: #333;
+  padding: 15px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navBar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navBar a:hover {
+  text-decoration: underline;
+}
+
+.formSection {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contactForm {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.inputGroup label {
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.inputGroup input, 
+.inputGroup textarea {
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.submitBtn {
+  background-color: #48bb78;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.submitBtn:hover {
+  background-color: #38a169;
+}

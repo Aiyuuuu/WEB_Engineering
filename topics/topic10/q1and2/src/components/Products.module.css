@@ -1,0 +1,76 @@
+.container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.navBar {
+  background: #333;
+  padding: 15px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navBar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navBar a:hover {
+  text-decoration: underline;
+}
+
+.productGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.productCard {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: white;
+  width: 220px;
+  box-shadow: 2px 2px 8px lightgray;
+  text-align: center;
+}
+
+.productImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.productName {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.productPrice {
+  font-size: 16px;
+  color: green;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.addBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.addBtn:hover {
+  background-color: #0056b3;
+}

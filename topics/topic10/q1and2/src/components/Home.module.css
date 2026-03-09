@@ -1,0 +1,62 @@
+.homeContainer {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.navBar {
+  background: #333;
+  padding: 15px;
+  margin-bottom: 40px;
+}
+
+.navBar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navBar a:hover {
+  text-decoration: underline;
+}
+
+.heroSection {
+  padding: 50px 20px;
+  background: #e2e8f0;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.heroSection h1 {
+  font-size: 40px;
+  color: #1a202c;
+}
+
+.shopBtn {
+  background: #007bff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.featureBox {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
