@@ -1,0 +1,17 @@
+.container {
+  padding: 10px;
+}
+
+.profileHeader {
+  color: #333;
+}
+
+.label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.text {
+  color: #666;
+  margin-bottom: 10px;
+}

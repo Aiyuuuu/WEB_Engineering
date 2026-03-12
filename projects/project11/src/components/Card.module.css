@@ -1,0 +1,47 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px;
+  width: 250px;
+  background-color: white;
+  color: #333;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 15px;
+}
+
+.content h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+}
+
+.content p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}

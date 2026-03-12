@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* I removed the default styles to keep it clean */
+body {
+  margin: 0;
+  padding: 0;
+}
+
